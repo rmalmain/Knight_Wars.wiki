@@ -1,8 +1,8 @@
-## Types of buildings
+### Types of buildings
 
 For the moment there is only one type of building : the castle. It generates one knight and one gold per second.
 
-## Colors
+### Colors
 
 You can see if a building belongs to you by looking at its color.
 
