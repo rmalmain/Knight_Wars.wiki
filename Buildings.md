@@ -1,6 +1,11 @@
 ### Types of buildings
 
-For the moment there is only one type of building : the castle. It generates one knight and one gold per second.
+* Basic castle: produces knights and gold
+* Fortified castle: more knight and gold generation
+* Garrison: specialized in knight generation
+* Citadel: turret throwing arrows to nearby enemies
+* market: specialized in gold generation
+* Forge : increase knights defense
 
 ### Colors
 
