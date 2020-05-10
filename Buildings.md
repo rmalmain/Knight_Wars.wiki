@@ -4,7 +4,7 @@
 * Fortified castle: more knight and gold generation
 * Garrison: specialized in knight generation
 * Citadel: turret throwing arrows to nearby enemies
-* market: specialized in gold generation
+* Market: specialized in gold generation
 * Forge : increase knights defense
 
 ### Colors
