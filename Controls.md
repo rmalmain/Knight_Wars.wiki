@@ -4,6 +4,6 @@ To choose the percentage of units to send to battle, click on one of the buttons
 
 To send units from one building to another, use drag and drop between the building you want take units from and the building you want to send units to.
 
-To display more informations about a building, such as how much gold it generates and how much knights it produces, simply click on a building.
+To display what upgardes are available or upgarde a building, click on the building.
 
 ![](https://github.com/romuche98/Knight_Wars/blob/master/android/assets/preview/game-screen.png)
